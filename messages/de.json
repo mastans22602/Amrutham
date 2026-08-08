@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "siteName": "Amrutham",
+    "tagline": "The Nectar of Indian Cuisine",
+    "description": "Authentische indische Küche in Moosburg an der Isar – traditionelle Gerichte, vegetarische, vegane und Halal-Optionen."
+  },
+  "nav": {
+    "home": "Start",
+    "menu": "Speisekarte",
+    "about": "Über uns",
+    "reservation": "Reservierung",
+    "order": "Online bestellen",
+    "location": "Standort",
+    "contact": "Kontakt",
+    "imprint": "Impressum",
+    "privacy": "Datenschutz",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen"
+  },
+  "cta": {
+    "orderOnline": "Online bestellen",
+    "reserveTable": "Tisch reservieren",
+    "viewMenu": "Speisekarte ansehen",
+    "getDirections": "Route planen",
+    "callUs": "Anrufen",
+    "sendMessage": "Nachricht senden"
+  },
+  "home": {
+    "headline": "Authentische indische Aromen, mit Tradition zubereitet",
+    "support": "Willkommen im Amrutham Indisches Restaurant in Moosburg an der Isar – traditionelle Gerichte in warmem Ambiente.",
+    "comingSoon": "Startseite – Inhalte folgen in Phase 3"
+  },
+  "pages": {
+    "menu": {
+      "title": "Speisekarte",
+      "description": "Digitale Speisekarte – Suche und Filter folgen in Phase 4.",
+      "comingSoon": "Menü-Erlebnis in Vorbereitung"
+    },
+    "about": {
+      "title": "Über uns",
+      "comingSoon": "Über-uns-Inhalte in Vorbereitung"
+    },
+    "reservation": {
+      "title": "Reservierung",
+      "comingSoon": "Reservierungsformular in Vorbereitung"
+    },
+    "order": {
+      "title": "Online bestellen",
+      "comingSoon": "Bestellseite in Vorbereitung",
+      "launch": "Zur Bestellplattform"
+    },
+    "location": {
+      "title": "Standort",
+      "comingSoon": "Standort & Öffnungszeiten in Vorbereitung"
+    },
+    "contact": {
+      "title": "Kontakt",
+      "comingSoon": "Kontaktformular in Vorbereitung"
+    },
+    "imprint": {
+      "title": "Impressum"
+    },
+    "privacy": {
+      "title": "Datenschutz"
+    }
+  },
+  "footer": {
+    "rights": "Alle Rechte vorbehalten."
+  }
+}

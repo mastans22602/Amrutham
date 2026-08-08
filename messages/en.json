@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "siteName": "Amrutham",
+    "tagline": "The Nectar of Indian Cuisine",
+    "description": "Authentic Indian cuisine in Moosburg an der Isar — traditional dishes with vegetarian, vegan, and Halal options."
+  },
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "about": "About",
+    "reservation": "Reservation",
+    "order": "Order Online",
+    "location": "Location",
+    "contact": "Contact",
+    "imprint": "Imprint",
+    "privacy": "Privacy Policy",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "cta": {
+    "orderOnline": "Order Online",
+    "reserveTable": "Reserve a Table",
+    "viewMenu": "View Menu",
+    "getDirections": "Get Directions",
+    "callUs": "Call Us",
+    "sendMessage": "Send Message"
+  },
+  "home": {
+    "headline": "Authentic Indian Flavours, Crafted with Tradition",
+    "support": "Welcome to Amrutham Indisches Restaurant in Moosburg an der Isar — traditional dishes in a warm, stylish setting.",
+    "comingSoon": "Home page content arrives in Phase 3"
+  },
+  "pages": {
+    "menu": {
+      "title": "Menu",
+      "description": "Digital menu — search and filters arrive in Phase 4.",
+      "comingSoon": "Menu experience coming soon"
+    },
+    "about": {
+      "title": "About",
+      "comingSoon": "About content coming soon"
+    },
+    "reservation": {
+      "title": "Reservation",
+      "comingSoon": "Reservation form coming soon"
+    },
+    "order": {
+      "title": "Order Online",
+      "comingSoon": "Ordering page coming soon",
+      "launch": "Open ordering platform"
+    },
+    "location": {
+      "title": "Location",
+      "comingSoon": "Location & hours coming soon"
+    },
+    "contact": {
+      "title": "Contact",
+      "comingSoon": "Contact form coming soon"
+    },
+    "imprint": {
+      "title": "Imprint"
+    },
+    "privacy": {
+      "title": "Privacy Policy"
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  }
+}
