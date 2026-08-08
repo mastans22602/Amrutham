@@ -1,0 +1,81 @@
+{
+  "name": "Amrutham Indisches Restaurant",
+  "tagline": "The Nectar of Indian Cuisine",
+  "legalName": "Annapurna Foods UG",
+  "owner": {
+    "firstName": "Sai",
+    "lastName": "Pathapati"
+  },
+  "address": {
+    "street": "Neustadtstraße 22",
+    "postalCode": "85368",
+    "city": "Moosburg an der Isar",
+    "country": "Germany",
+    "countryCode": "DE",
+    "lat": 48.4764582,
+    "lng": 11.9369786
+  },
+  "phone": "+49 8761 7293654",
+  "phoneE164": "+4987617293654",
+  "email": "info@amrutham-indisch.de",
+  "website": "https://amrutham-indisch.de",
+  "orderOnlineUrl": "https://amrutham.order.app.hd.digital",
+  "reservationWidgetUrl": "https://reservation.dish.co/widget/hydra-7debcb48-c96e-466e-9f4e-d570c20aaa9b",
+  "menuPdfUrl": "https://cdn.website.dish.co/media/ce/25/10072742/Menu-Amrutham.pdf",
+  "logoUrl": "https://cdn.website.dish.co/media/27/8d/10058096/Amrutham-Indisches-Restaurant-Amrutham-logo-JPG.jpg",
+  "register": {
+    "court": "Amtsgericht München",
+    "number": "312958",
+    "localTaxNumber": "312958"
+  },
+  "openingHours": {
+    "timezone": "Europe/Berlin",
+    "monday": [
+      "11:00-14:00",
+      "17:00-22:00"
+    ],
+    "tuesday": [
+      "17:00-22:00"
+    ],
+    "wednesday": [
+      "11:00-14:00",
+      "17:00-22:00"
+    ],
+    "thursday": [
+      "11:00-14:00",
+      "17:00-22:00"
+    ],
+    "friday": [
+      "11:00-14:00",
+      "17:00-22:00"
+    ],
+    "saturday": [
+      "12:00-22:00"
+    ],
+    "sunday": [
+      "12:00-22:00"
+    ]
+  },
+  "services": [
+    "Catering",
+    "Delivery",
+    "Outside seating",
+    "Self parking",
+    "Takeaway",
+    "Wedding receptions"
+  ],
+  "paymentMethods": [
+    "Cash",
+    "Contactless payment",
+    "Mastercard",
+    "PayPal",
+    "VISA",
+    "Maestro",
+    "EC Card"
+  ],
+  "languagesOnExistingSite": [
+    "de",
+    "en",
+    "and others via dish platform"
+  ]
+}
